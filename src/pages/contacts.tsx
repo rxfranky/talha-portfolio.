@@ -105,10 +105,10 @@ export default function Contact() {
                     />
                 </div>
                 <div id="form" className="w-280.25 border">
-                    <p id="top" className='flex gap-1 items-center bg-white py-0.5 pl-1'>
+                    <div id="top" className='flex gap-1 items-center bg-white py-0.5 pl-1'>
                         <VscTerminalCmd className='size-7 bg-black text-white p-0.5' />
                         <TypewriterEffect words={qIsPending ? words2 : words3} wordsParentClassName='flex gap-2' cursorClassName="w-2.5 h-6.5 bg-black rounded-none self-center" />
-                    </p>
+                    </div>
                     <div className='p-6'>
                         <form onClick={() => setShowDropdown(false)} className='flex flex-col gap-5' action={formAction}>
                             <div className='flex flex-col' id="form-compo">

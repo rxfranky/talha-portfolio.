@@ -129,11 +129,11 @@ export default function Header() {
                                 animate={{ x: xVal.id === 'services' ? xVal.val : '', y: yVal.id === 'services' ? yVal.val : '' }}
                                 transition={{ duration: 0.1, stiffness: 900 }}
                             >
-                                {((onHover.id === 'services' && onHover.val) || pathname === '/services') && (<span className="text-2xl">
+                                {(onHover.id === 'services' && onHover.val) && (<span className="text-2xl">
                                     &lt;
                                 </span>)}
                                 <li>Services</li>
-                                {((onHover.id === 'services' && onHover.val) || pathname === '/services') && (<span className="text-2xl">
+                                {(onHover.id === 'services' && onHover.val) && (<span className="text-2xl">
                                     &gt;
                                 </span>)}
                             </motion.div>
@@ -149,11 +149,11 @@ export default function Header() {
                                 animate={{ x: xVal.id === 'about' ? xVal.val : '', y: yVal.id === 'about' ? yVal.val : '' }}
                                 transition={{ duration: 0.1, stiffness: 900 }}
                             >
-                                {((onHover.id === 'about' && onHover.val) || pathname === '/about') && (<span className="text-2xl">
+                                {(onHover.id === 'about' && onHover.val) && (<span className="text-2xl">
                                     &lt;
                                 </span>)}
                                 <li>About</li>
-                                {((onHover.id === 'about' && onHover.val) || pathname === '/about') && (<span className="text-2xl">
+                                {(onHover.id === 'about' && onHover.val) && (<span className="text-2xl">
                                     &gt;
                                 </span>)}
                             </motion.div>

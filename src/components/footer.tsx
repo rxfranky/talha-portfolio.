@@ -1,5 +1,7 @@
 import myPic from '../assets/my-photo-bg.png'
 import { NavLink, useLocation } from 'react-router'
+import FooterLink from './footer-link'
+import { motion } from 'motion/react'
 
 
 export default function Footer() {
@@ -19,39 +21,39 @@ export default function Footer() {
                 <div id="right-sec" className='flex flex-col justify-between w-[54vw]'>
                     <div id="up-sec">
                         <p className='text-[106px] leading-26 text-center'>SAHID AFRIDI</p>
-                        <p className='flex justify-between px-3 mt-5'>
-                            <span className='text-xl hover:underline'>mdtalha9434@gmail.com</span>
-                            <span className='text-xl hover:underline'>+91 7634849434</span>
-                        </p>
+                        <div className='flex justify-between px-3 mt-6'>
+                            <FooterLink underLineW={252} text='mdtalha9434@gmail.com' />
+                            <FooterLink text='+91 7634849434' underLineW={168} />
+                        </div>
                     </div>
                     <div id="btm-sec" className='flex justify-between items-end mb-3 px-3 text-xl'>
-                        <ul>
-                            <NavLink to={'/'} className={'hover:underline'}>
-                                <li>HOME</li>
+                        <div className='flex flex-col gap-0.5'>
+                            <NavLink to={'/'}>
+                                <FooterLink underLineW={47} text='HOME' />
                             </NavLink>
-                            <NavLink to={'/projects'} className={'hover:underline'}>
-                                <li>PROJECTS</li>
+                            <NavLink to={'/projects'}>
+                                <FooterLink text='PROJECTS' underLineW={95} />
                             </NavLink>
-                            <NavLink to={pathname !== '/' ? '/#services-sec' : ''} className={'hover:underline'}>
-                                <li onClick={(e) => { pathname === '/' && handleClick(e, 'services-sec') }}>SERVICES</li>
+                            <NavLink to={pathname !== '/' ? '/#services-sec' : ''} onClick={(e) => { pathname === '/' && handleClick(e, 'services-sec') }}>
+                                <FooterLink text='SERVICES' underLineW={95} />
                             </NavLink>
-                            <NavLink to={'/contact'} className={'hover:underline'}>
-                                <li>CONTACT</li>
+                            <NavLink to={'/contact'}>
+                                <FooterLink text='CONTACT' underLineW={80} />
                             </NavLink>
-                            <li className='border px-1.5 py-0.5 mt-3'>PRIVACY POLICY</li>
-                        </ul>
-                        <ul className='text-end'>
-                            <NavLink to={'https://github.com/rxfranky'} className={'hover:underline'}>
-                                <li>GITHUB</li>
+                            <motion.p transition={{ duration: 0.4 }} whileHover={{ backgroundColor: 'white', color: 'black' }} className='border cursor-pointer px-1.5 py-0.5 mt-2.5'>PRIVACY POLICY</motion.p>
+                        </div>
+                        <div className='flex flex-col items-end gap-0.5 justify-end'>
+                            <NavLink to={'https://github.com/rxfranky'}>
+                                <FooterLink text='GITHUB' underLineW={71} />
                             </NavLink>
-                            <NavLink to={'https://x.com/mdtalha06'} className={'hover:underline'}>
-                                <li>X [TWITTER]</li>
+                            <NavLink to={'https://x.com/mdtalha06'}>
+                                <FooterLink text='X [TWITTER]' underLineW={129} />
                             </NavLink>
-                            <NavLink to={'https://instagram.com/rx_franky'} className={'hover:underline'}>
-                                <li>INSTAGRAM</li>
+                            <NavLink to={'https://instagram.com/rx_franky'}>
+                                <FooterLink text='INSTAGRAM' underLineW={107} />
                             </NavLink>
-                            <li className='border px-1.5 py-0.5 mt-3'>TERMS & CONDITIONS</li>
-                        </ul>
+                            <motion.p transition={{ duration: 0.4 }} whileHover={{ backgroundColor: 'white', color: 'black' }} className='border cursor-pointer px-1.5 py-0.5 mt-2.5'>TERMS & CONDITIONS</motion.p>
+                        </div>
                     </div>
                 </div>
             </div>
