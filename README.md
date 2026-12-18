@@ -1,6 +1,6 @@
 # My Portfolio Web Application
 
-A full-stack **Portfolio Web Application** built with **Node.js, Express, React and Motion.dev**, featuring email notifications, and a modern UI.
+A full-stack **Portfolio Web Application** built with **Node.js, Express, React and Motion.dev**, featuring email notifications, and a modern, responsibe UI.
 
 [Backend Repo](https://github.com/rxfranky/talha-portfolio-backend)
 [Deployed Link](https://talha-portfolio-gold-five.vercel.app/)

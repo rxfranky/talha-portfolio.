@@ -7,7 +7,7 @@ export default function FooterLink({ text, underLineW }: { text: string; underLi
 
     return (
         <>
-            <div className='text-xl h-5.5' onMouseEnter={() => setShowUnderline((val) => !val)} onMouseLeave={() => setShowUnderline((val) => !val)}>
+            <div className='text-xl h-5.5' onMouseEnter={() => setShowUnderline(true)} onMouseLeave={() => setShowUnderline(false)}>
                 <p className='leading-5'>{text}</p>
                 <AnimatePresence>
                     {showUnderline && (

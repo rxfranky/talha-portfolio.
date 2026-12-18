@@ -60,7 +60,7 @@ export default function Contact() {
     }
 
     const para = "Have an Idea? Let’s Make It Real"
-    const className = 'font-medium text-[42px] text-white leading-11'
+    const className = 'font-medium text-[42px] text-white leading-11 max-md:text-[19px] max-md:leading-5.5'
 
     const words = (para.split(' ').map((word) => {
         return {
@@ -100,30 +100,30 @@ export default function Contact() {
                 <div className="mb-7">
                     <TypewriterEffect
                         words={words}
-                        cursorClassName="w-2.5 h-10 bg-white rounded-none self-center"
-                        wordsParentClassName="flex gap-6"
+                        cursorClassName="w-2.5 h-10 max-md:h-5 max-md:w-2 bg-white rounded-none self-center"
+                        wordsParentClassName="flex gap-6 max-md:gap-2.5"
                     />
                 </div>
-                <div id="form" className="w-280.25 border">
+                <div id="form" className="w-280.25 max-md:w-fit border">
                     <div id="top" className='flex gap-1 items-center bg-white py-0.5 pl-1'>
                         <VscTerminalCmd className='size-7 bg-black text-white p-0.5' />
                         <TypewriterEffect words={qIsPending ? words2 : words3} wordsParentClassName='flex gap-2' cursorClassName="w-2.5 h-6.5 bg-black rounded-none self-center" />
                     </div>
-                    <div className='p-6'>
-                        <form onClick={() => setShowDropdown(false)} className='flex flex-col gap-5' action={formAction}>
+                    <div className='p-6 max-md:p-3'>
+                        <form onClick={() => setShowDropdown(false)} className='flex flex-col gap-5 max-md:gap-3' action={formAction}>
                             <div className='flex flex-col' id="form-compo">
-                                <label className='text-2xl mb-1' htmlFor="name">FULL NAME*</label>
-                                <input className='text-4xl focus:outline-0 placeholder:text-white p-3 border' required id='name' type="text" name='name' placeholder='[Your Name]' />
+                                <label className='text-2xl max-md:text-xl mb-1' htmlFor="name">FULL NAME*</label>
+                                <input className='text-4xl max-md:text-2xl focus:outline-0 placeholder:text-white p-3 max-md:p-1.5 border' required id='name' type="text" name='name' placeholder='[Your Name]' />
                             </div>
                             <div className='flex flex-col' id="form-compo">
-                                <label className='text-2xl mb-1' htmlFor="email">EMAIL*</label>
-                                <input className='text-4xl focus:outline-0 placeholder:text-white p-3 border' required id='email' type="email" name='email' placeholder='[example@gmail.com]' />
+                                <label className='text-2xl max-md:text-xl mb-1' htmlFor="email">EMAIL*</label>
+                                <input className='text-4xl max-md:text-2xl max-md:p-1.5 focus:outline-0 placeholder:text-white p-3 border' required id='email' type="email" name='email' placeholder='[example@gmail.com]' />
                             </div>
                             <div className='flex flex-col relative'>
-                                <label className='text-2xl mb-1'>LOCATION*</label>
-                                <motion.span animate={{ rotate: showDropdown ? 180 : 0 }} className='absolute cursor-pointer right-3.5 top-15'><TfiAngleDown /></motion.span>
+                                <label className='text-2xl max-md:text-xl mb-1'>LOCATION*</label>
+                                <motion.span animate={{ rotate: showDropdown ? 180 : 0 }} className='absolute cursor-pointer right-3.5 top-15 max-md:top-12'><TfiAngleDown /></motion.span>
                                 <input
-                                    className='text-4xl no-datalist-arrow placeholder:text-white p-3 border focus:outline-0'
+                                    className='text-4xl max-md:text-2xl no-datalist-arrow placeholder:text-white p-3 max-md:p-1.5 border focus:outline-0'
                                     list='locations'
                                     name="location"
                                     required
@@ -139,18 +139,18 @@ export default function Contact() {
                                 </datalist>
                             </div>
                             <div className='flex flex-col'>
-                                <label className='text-2xl mb-1' htmlFor="msg">MESSAGE*</label>
-                                <textarea className='border p-3 placeholder:text-white text-4xl focus:outline-0' name="message" id="msg" cols={30} rows={2} placeholder='[Your Message]' required></textarea>
+                                <label className='text-2xl max-md:text-xl mb-1' htmlFor="msg">MESSAGE*</label>
+                                <textarea className='border max-md:p-1.5 max-md:text-2xl p-3 placeholder:text-white text-4xl focus:outline-0' name="message" id="msg" rows={2} placeholder='[Your Message]' required></textarea>
                             </div>
-                            <button disabled={isSubmitting || isPending || qIsPending} className='bg-white py-3 cursor-pointer disabled:opacity-85 mt-6 text-black text-4xl font-medium'>{(isSubmitting || isPending) ? 'Submitting...' : isSubmitted ? 'Submitted' : 'SUBMIT'}</button>
+                            <button disabled={isSubmitting || isPending || qIsPending} className='bg-white py-3 cursor-pointer disabled:opacity-85 mt-6 text-black text-4xl max-md:text-2xl max-md:py-1.5 font-medium'>{(isSubmitting || isPending) ? 'Submitting...' : isSubmitted ? 'Submitted' : 'SUBMIT'}</button>
                         </form>
                     </div>
                 </div>
             </section>
             {(isError && error.valiErrors) && (
-                <ul className='bg-white w-280.25 p-3 m-auto mt-10 flex flex-col gap-2'>
+                <ul className='bg-white w-280.25 max-md:w-full max-md:mx-2.5 max-md:p-1.5 p-3 m-auto mt-10 flex flex-col gap-2'>
                     {error.valiErrors.map((err: any) => (
-                        <li className='bg-red-300 text-black px-3 py-px'>
+                        <li className='bg-red-300 text-black px-3 max-md:px-1.5 py-px'>
                             {err.msg}
                         </li>
                     ))}

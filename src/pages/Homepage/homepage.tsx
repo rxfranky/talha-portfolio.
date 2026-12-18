@@ -23,32 +23,32 @@ export default function Homepage() {
     const words = [
         {
             text: 'WEB',
-            className: 'text-3xl text-white mt-0.5 font-normal'
+            className: 'text-3xl max-md:text-lg text-white md:mt-0.5 font-normal'
         },
         {
             text: 'DEVELOPER',
-            className: 'text-3xl text-white mt-0.5 font-normal'
+            className: 'text-3xl max-md:text-lg text-white md:mt-0.5 font-normal'
         }
     ]
 
     return (
         <>
             <main id="parent">
-                <section id="top" className="bg-[url('../src/assets/my-photo-bg.png')] bg-cover bg-center min-h-screen relative">
-                    <div className="absolute bottom-6">
+                <section id="top" className="bg-[url('../src/assets/my-photo-bg.png')] max-md:bg-[url('../src/assets/my-photo-mobile.png')] bg-cover bg-center h-screen relative">
+                    <div className="absolute bottom-6 max-md:bottom-2.5">
                         <TypewriterEffect
-                            cursorClassName="w-2.5 h-9 bg-white rounded-none"
-                            className="ml-2.5"
+                            cursorClassName="w-2.5 max-md:w-2 h-9 max-md:h-6 bg-white rounded-none"
+                            className="ml-2.5 max-md:ml-1.5"
                             words={words}
-                            wordsParentClassName="flex gap-4"
+                            wordsParentClassName="flex gap-4 max-md:gap-2"
                         />
-                        <h1 className="text-[170px] mt-7 leading-31 font-[450] tracking-wide ml-5 text-nowrap"><EncryptedText text="Md Talha" revealDelayMs={80} /></h1>
+                        <h1 className="text-[170px] max-md:text-[45px] max-md:leading-8.5 mt-7 max-md:mt-1.5 leading-31 font-[450] md:tracking-wide ml-5 max-md:ml-2.5 text-nowrap"><EncryptedText text="Md Talha" revealDelayMs={85} /></h1>
                     </div>
                 </section>
                 <About />
                 <Projects />
-                <section className="my-50">
-                    <InfiniteMovingCards items={skills} speed="slow" />
+                <section className="my-50 max-md:my-30">
+                    <InfiniteMovingCards items={skills} className="max-md:w-110" speed="slow" />
                 </section>
                 <Services />
                 <Tools />

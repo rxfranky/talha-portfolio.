@@ -81,7 +81,7 @@ export const InfiniteMovingCards = ({
       >
         {items.map((item, idx) => (
           <li
-            className="relative max-md:w-87.5 shrink-0"
+            className="relative max-md:w-fit shrink-0"
             key={item}
           >
             <div

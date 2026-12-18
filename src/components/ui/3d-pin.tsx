@@ -55,11 +55,12 @@ export const PinContainer = ({
         </div>
         </div> */}
       <PinPerspective title={title} href={href} />
-      <div style={{
-        transform: transform,
-      }}
-        className={cn(" relative z-50 ", className)}
-      >{children}</div>
+      <div
+        style={{ transform: transform }}
+        className={cn("relative z-50 ", className)}
+      >
+        {children}
+      </div>
     </a>
   );
 };
@@ -72,7 +73,7 @@ export const PinPerspective = ({
   href?: string;
 }) => {
   return (
-    <motion.div className="pointer-events-none size-7.75 absolute bottom-3.25 flex items-center justify-center opacity-0 group-hover/pin:opacity-100 z-60 transition duration-500">
+    <motion.div className="pointer-events-none max-md:hidden size-7.75 absolute bottom-3.25 flex items-center justify-center opacity-0 group-hover/pin:opacity-100 z-60 transition duration-500">
       <div className=" w-full h-full -mt-7 flex-none  inset-0">
         <div className="absolute bottom-20 inset-x-0  flex justify-center">
           <span

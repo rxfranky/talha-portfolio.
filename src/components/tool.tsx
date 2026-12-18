@@ -49,15 +49,15 @@ export default function Tool({ Icon, title, desc, strength }: { Icon: IconType; 
                         </div>
                     )}
                 </AnimatePresence>
-                <div id="parent" className='flex justify-between w-127.75 p-2.5 border items-center'>
+                <div id="parent" className='flex justify-between w-127.75 max-md:w-80 max-md:p-2 p-2.5 border items-center'>
                     <div className='flex gap-4 items-center justify-center'>
-                        <div className='bg-white p-2.5 flex justify-center items-center'><Icon className='text-black size-13' /></div>
+                        <div className='bg-white p-2.5 max-md:p-2 flex justify-center items-center'><Icon className='text-black size-13 max-md:size-11.5' /></div>
                         <div>
-                            <span className='text-3xl'>{title}</span>
-                            <p className='text-[16px] mt-2'>{desc}</p>
+                            <span className='text-3xl max-md:text-xl'>{title}</span>
+                            <p className='text-[16px] max-md:text-[10px] mt-2'>{desc}</p>
                         </div>
                     </div>
-                    <motion.span className='text-2xl font-medium'>{rounded}</motion.span>
+                    <motion.span className='text-2xl max-md:text-xl font-medium'>{rounded}</motion.span>
                 </div>
                 <AnimatePresence>
                     {onHover && (
