@@ -48,7 +48,7 @@ export default function Homepage() {
                 <About />
                 <Projects />
                 <section className="my-50 max-md:my-30">
-                    <InfiniteMovingCards items={skills} className="max-md:w-110" speed="slow" />
+                    <InfiniteMovingCards items={skills} className="max-md:w-110 max-sm:w-78" speed="slow" />
                 </section>
                 <Services />
                 <Tools />
